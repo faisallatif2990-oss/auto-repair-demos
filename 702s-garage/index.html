@@ -13,28 +13,28 @@
 <style>
   :root{
     color-scheme: dark;
-    --paper:#12100B;
-    --paper-2:#181410;
-    --sheet:#1E1A13;
-    --ink:#F1EBDA;
-    --ink-deep:#0B0906;
-    --ink-2:#B8AF97;
-    --ink-3:#968C74;
-    --amber:#E9A13B;
-    --amber-deep:#C9821E;
-    --amber-ink:#E9A13B;
-    --amber-tint:rgba(233,161,59,.14);
-    --line:#2C2719;
-    --line-strong:#4A4230;
-    --on-ink:#E9E2D0;
-    --on-ink-2:#B7AE97;
+    --paper:#0B0B0D;
+    --paper-2:#121215;
+    --sheet:#17171B;
+    --ink:#F4F4F1;
+    --ink-deep:#070708;
+    --ink-2:#B9B9BE;
+    --ink-3:#8E8E96;
+    --amber:#0066B1;
+    --amber-deep:#004E87;
+    --amber-ink:#57A8E8;
+    --amber-tint:rgba(0,102,177,.16);
+    --line:#26262C;
+    --line-strong:#45454E;
+    --on-ink:#ECECEA;
+    --on-ink-2:#B7B7BC;
     --line-ink:rgba(250,247,240,.14);
-    --field:#161310;
+    --field:#121216;
     --ok:#57C57B;
     --ok-bg:#15301D;
     --err:#F08A80;
     --err-bg:#3B1D19;
-    --focus:#E9A13B;
+    --focus:#4DA3E0;
     --ease:cubic-bezier(0.22,1,0.36,1);
   }
   html{scroll-behavior:smooth}
@@ -76,7 +76,7 @@
   .section.white{background:var(--sheet)}
   .section.paper2{background:var(--paper-2)}
   .section.ink{background:var(--ink-deep);color:var(--on-ink)}
-  .section.ink h2{color:#FBF7EA}
+  .section.ink h2{color:#F4F4F1}
   .section-head{max-width:720px}
 
   /* Underline that draws itself on hover, for text links */
@@ -92,18 +92,18 @@
   /* Buttons — one style everywhere: solid ink or amber, small radius */
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    background:var(--amber);color:#171310;border:1.5px solid var(--amber);
+    background:var(--amber);color:#fff;border:1.5px solid var(--amber);
     font-weight:700;font-size:16px;text-decoration:none;padding:0 26px;min-height:52px;border-radius:8px;cursor:pointer;
     transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease),transform .1s var(--ease);
   }
   .btn:hover{background:var(--amber-deep);border-color:var(--amber-deep)}
   .btn:active{transform:translateY(1px)}
-  .btn.amber{background:var(--amber);border-color:var(--amber);color:#171310}
+  .btn.amber{background:var(--amber);border-color:var(--amber);color:#fff}
   .btn.amber:hover{background:var(--amber-deep);border-color:var(--amber-deep)}
   .btn.secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
   .btn.secondary:hover{background:rgba(241,235,218,.08);color:var(--ink)}
-  .btn.outline-w{background:transparent;color:#FBF7EA;border-color:rgba(251,247,234,.85)}
-  .btn.outline-w:hover{background:#FBF7EA;color:var(--ink);border-color:#FBF7EA}
+  .btn.outline-w{background:transparent;color:#F4F4F1;border-color:rgba(251,247,234,.85)}
+  .btn.outline-w:hover{background:#F4F4F1;color:var(--ink);border-color:#F4F4F1}
   .btn.small{min-height:44px;padding:0 20px;font-size:15px}
   .btn.call{white-space:nowrap}
   .btn[disabled]{opacity:.55;cursor:default}
@@ -114,7 +114,7 @@
   .topbar-meta{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
   .topbar-meta span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
   .topbar-meta svg{width:14px;height:14px;color:var(--amber);flex:0 0 14px}
-  .topbar a{color:#FBF7EA;text-decoration:none;font-weight:700;white-space:nowrap}
+  .topbar a{color:#F4F4F1;text-decoration:none;font-weight:700;white-space:nowrap}
   .topbar a:hover{text-decoration:underline;text-underline-offset:3px}
 
   /* Sticky header */
@@ -126,7 +126,7 @@
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-height:44px}
   .brand-mark{
     width:42px;height:42px;flex:0 0 42px;border-radius:8px;background:var(--amber);
-    color:#171310;display:flex;align-items:center;justify-content:center;
+    color:#fff;display:flex;align-items:center;justify-content:center;
   }
   .brand-mark svg{width:22px;height:22px}
   .brand-name{
@@ -141,19 +141,19 @@
     transition:background-color .18s var(--ease),color .18s var(--ease);
   }
   nav.main a:hover,nav.main a:focus-visible,nav.main a:active,nav.main a.active{
-    background:var(--amber);color:#000;
+    background:var(--amber);color:#fff;
   }
   nav.main a.btn{margin-left:10px;border-radius:8px}
-  nav.main a.btn:hover,nav.main a.btn:focus-visible,nav.main a.btn:active{background:var(--amber-deep);color:#000}
+  nav.main a.btn:hover,nav.main a.btn:focus-visible,nav.main a.btn:active{background:var(--amber-deep);color:#fff}
   a.btn.header-call{display:none}
 
   /* Live-status bar — sits at the top inside the sticky header, and
      only appears once this customer has a booking to follow. */
-  .live-bar{background:var(--amber);color:#171310;border-top:1px solid var(--amber-deep)}
+  .live-bar{background:var(--amber);color:#fff;border-top:1px solid var(--amber-deep)}
   .live-bar[hidden]{display:none}
   .live-bar-in{display:flex;gap:4px 18px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
   .live-bar-link{
-    color:#171310;font-weight:800;text-decoration:none;font-size:16px;
+    color:#fff;font-weight:800;text-decoration:none;font-size:16px;
     display:inline-flex;align-items:center;min-height:36px;
   }
   .live-bar-link::before{
@@ -162,7 +162,7 @@
   }
   @keyframes livepulse{0%,100%{opacity:1}50%{opacity:.3}}
   .live-bar-link:hover{text-decoration:underline;text-underline-offset:3px}
-  .live-bar-stage{font-size:14.5px;font-weight:600;color:#4A3508}
+  .live-bar-stage{font-size:14.5px;font-weight:600;color:#fff}
   #view-booking[hidden]{display:none}
 
   /* Hero — full-bleed repair film under a warm dark scrim */
@@ -181,11 +181,11 @@
   }
   .hero-inner{position:relative;z-index:2;padding:118px 0 108px;max-width:760px}
   .hero .label{color:var(--amber)}
-  .hero h1{color:#FBF7EA}
-  .hero .lede{color:#EDE5CF;font-size:18.5px}
+  .hero h1{color:#F4F4F1}
+  .hero .lede{color:#E7E7E2;font-size:18.5px}
   .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-  .hero-call{margin-top:22px;color:#EDE5CF;font-size:16px}
-  .hero-call a{color:#FBF7EA;font-weight:700}
+  .hero-call{margin-top:22px;color:#E7E7E2;font-size:16px}
+  .hero-call a{color:#F4F4F1;font-weight:700}
   .hero-inner > *{animation:rise .85s var(--ease) both}
   .hero-inner > *:nth-child(2){animation-delay:.08s}
   .hero-inner > *:nth-child(3){animation-delay:.16s}
@@ -232,7 +232,7 @@
     transition:background-color .15s var(--ease),color .15s var(--ease),border-color .15s var(--ease);
   }
   .seg .tile:hover{background:var(--paper-2)}
-  .seg .tile[aria-checked="true"]{background:var(--amber);color:#171310;border-color:var(--amber-deep)}
+  .seg .tile[aria-checked="true"]{background:var(--amber);color:#fff;border-color:var(--amber-deep)}
   .seg .tile .tile-photo{display:block;aspect-ratio:16/10;overflow:hidden;background:var(--ink-deep)}
   .seg .tile .tile-photo img{width:100%;height:100%;object-fit:cover}
   .seg .tile .tile-name{display:block;text-align:center;padding:10px 8px}
@@ -261,8 +261,8 @@
     margin-top:16px;background:var(--amber);border-radius:8px;
     padding:18px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between;
   }
-  .est-bar .lab{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#5C430D}
-  .est-bar .total{font-weight:800;font-size:38px;color:#171310;line-height:1;font-variant-numeric:tabular-nums}
+  .est-bar .lab{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#fff}
+  .est-bar .total{font-weight:800;font-size:38px;color:#fff;line-height:1;font-variant-numeric:tabular-nums}
   .est-note{color:var(--ink-2);font-size:15px;margin-top:16px;max-width:44em}
   .est-msg{color:var(--amber-ink);font-weight:600;margin-top:12px}
   .est-msg[hidden]{display:none}
@@ -321,9 +321,9 @@
   .chip .dow{font-size:12.5px;letter-spacing:.03em;color:var(--ink-3)}
   .chip .dnum{font-size:17px;font-weight:700;color:var(--ink)}
   .chip.time{flex-direction:row;font-variant-numeric:tabular-nums;font-weight:600}
-  .chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber-deep);color:#171310;font-weight:700}
-  .chip[aria-pressed="true"] .dow{color:#5C430D}
-  .chip[aria-pressed="true"] .dnum{color:#171310}
+  .chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber-deep);color:#fff;font-weight:700}
+  .chip[aria-pressed="true"] .dow{color:#fff}
+  .chip[aria-pressed="true"] .dnum{color:#fff}
   /* Pick-up & drop toggle */
   .toggle-row{
     display:flex;align-items:center;gap:14px;justify-content:space-between;
@@ -410,7 +410,7 @@
   .svc-photo{border-radius:6px;overflow:hidden;aspect-ratio:4/2.9;background:#2A251D}
   .svc-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
   .svc-row:hover .svc-photo img{transform:scale(1.02)}
-  .svc-row h3{font-size:21px;color:#FBF7EA;font-family:"Fraunces",Georgia,serif;font-weight:600}
+  .svc-row h3{font-size:21px;color:#F4F4F1;font-family:"Fraunces",Georgia,serif;font-weight:600}
   .svc-row p{color:var(--on-ink-2);font-size:15.5px;margin-top:5px;max-width:34em}
   .svc-row .req-link{
     background:none;border:none;padding:10px 2px;min-height:44px;cursor:pointer;
@@ -433,14 +433,14 @@
   /* Footer — ink */
   footer.site{background:var(--ink-deep);color:var(--on-ink-2)}
   .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding:60px 0 42px}
-  .footer-grid h4{font-size:14px;font-weight:700;color:#FBF7EA;margin:0 0 14px;text-transform:uppercase;letter-spacing:.1em}
+  .footer-grid h4{font-size:14px;font-weight:700;color:#F4F4F1;margin:0 0 14px;text-transform:uppercase;letter-spacing:.1em}
   .footer-grid p,.footer-grid li{font-size:15.5px;line-height:1.6}
   .footer-grid p + p{margin-top:10px}
   .footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
   .footer-grid a{color:var(--on-ink-2)}
-  .footer-grid a:hover{color:#FBF7EA}
+  .footer-grid a:hover{color:#F4F4F1}
   .f-brand-name{
-    font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:25px;color:#FBF7EA;
+    font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:25px;color:#F4F4F1;
     line-height:1.15;text-transform:uppercase;letter-spacing:.015em;
   }
   .footer-bar{
@@ -449,7 +449,7 @@
   }
   .footer-bar .fb-notes{display:grid;gap:4px}
   .owner-link{
-    background:none;border:none;color:#FBF7EA;font-weight:700;cursor:pointer;
+    background:none;border:none;color:#F4F4F1;font-weight:700;cursor:pointer;
     padding:10px 4px;text-decoration:underline;text-underline-offset:3px;font-size:14.5px;min-height:44px;
   }
   .owner-link:hover{color:var(--amber)}
@@ -501,7 +501,7 @@
   .dash-box{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:26px 28px;margin-top:28px}
   .dash-box-head{display:flex;align-items:center;gap:12px;justify-content:space-between}
   .dash-box-head h3{font-size:21px;font-family:"Fraunces",Georgia,serif;font-weight:600}
-  .dash-count{font-size:14px;font-weight:800;background:var(--amber);color:#171310;border-radius:999px;padding:3px 12px;font-variant-numeric:tabular-nums;flex:0 0 auto}
+  .dash-count{font-size:14px;font-weight:800;background:var(--amber);color:#fff;border-radius:999px;padding:3px 12px;font-variant-numeric:tabular-nums;flex:0 0 auto}
   .dash-box-sub{color:var(--ink-2);font-size:15px;margin-top:8px;max-width:48em}
   /* Jobs date picker — small and neat: one single line with just
      Month, Day and Year selects. It sits at the top of the Jobs box
@@ -547,7 +547,7 @@
   /* Message the shop — everything lives in the side pop-up panel */
   .assistant-id{display:flex;align-items:center;gap:10px}
   .assistant-avatar{
-    width:30px;height:30px;flex:0 0 30px;border-radius:999px;background:var(--amber);color:#171310;
+    width:30px;height:30px;flex:0 0 30px;border-radius:999px;background:var(--amber);color:#fff;
     display:flex;align-items:center;justify-content:center;
   }
   .assistant-avatar svg{width:15px;height:15px}
@@ -562,10 +562,10 @@
     max-width:92%;padding:7px 10px;border-radius:12px;font-size:13.5px;line-height:1.4;
   }
   .bubble.bot{background:#282219;border:1px solid var(--line);color:var(--ink);border-bottom-left-radius:4px;align-self:flex-start}
-  .bubble.user{background:var(--amber);color:#171310;border-bottom-right-radius:4px;align-self:flex-end;font-weight:500}
+  .bubble.user{background:var(--amber);color:#fff;border-bottom-right-radius:4px;align-self:flex-end;font-weight:500}
   .bubble .b-name{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--amber-ink);margin-bottom:3px}
   .bubble a{color:var(--amber-ink);font-weight:700}
-  .bubble.user a{color:#171310}
+  .bubble.user a{color:#fff}
   form.msg-form{display:grid;gap:8px;margin-top:10px}
   .msg-sent{background:var(--ok-bg);color:var(--ok);border-radius:8px;padding:12px 14px;font-weight:600}
   .msg-sent[hidden]{display:none}
@@ -587,10 +587,10 @@
     display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);
   }
   .chat-panel-head .assistant-id{flex:1 1 auto;min-width:0}
-  .chat-panel-head h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:15px;color:#FBF7EA;line-height:1.15}
+  .chat-panel-head h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:15px;color:#F4F4F1;line-height:1.15}
   .chat-close{
     flex:0 0 34px;width:34px;height:34px;border-radius:8px;border:1px solid var(--line-ink);
-    background:transparent;color:#FBF7EA;cursor:pointer;display:flex;align-items:center;justify-content:center;
+    background:transparent;color:#F4F4F1;cursor:pointer;display:flex;align-items:center;justify-content:center;
     transition:background-color .16s var(--ease);
   }
   .chat-close:hover{background:rgba(250,247,240,.12)}
@@ -609,7 +609,7 @@
   /* Floating chat button — opens the pop-up panel */
   .chat-fab{
     position:fixed;right:16px;bottom:16px;z-index:55;width:52px;height:52px;border-radius:999px;
-    background:var(--amber);border:none;color:#171310;cursor:pointer;
+    background:var(--amber);border:none;color:#fff;cursor:pointer;
     display:flex;align-items:center;justify-content:center;
     box-shadow:0 10px 28px rgba(0,0,0,.5);
     transition:background-color .16s var(--ease);
@@ -667,7 +667,7 @@
     nav.main a.btn{display:none}
     a.btn.header-call{
       display:inline-flex;min-height:40px;padding:0 15px;font-size:14.5px;flex:0 0 auto;
-      background:var(--amber);border-color:var(--amber);color:#171310;border-radius:8px;
+      background:var(--amber);border-color:var(--amber);color:#fff;border-radius:8px;
     }
     a.btn.header-call:hover{background:var(--amber-deep);border-color:var(--amber-deep)}
     nav.main{
@@ -829,7 +829,7 @@
             4440 Arville St #8, Las Vegas, NV 89103</p>
             <p>Mon–Fri · 7:00 AM – 4:30 PM<br />
             Phone: <a href="tel:+17026121575">(702) 612-1575</a></p>
-            <p><a class="u-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=San+Pedro+Automotive%2C+4440+Arville+St+%238%2C+Las+Vegas%2C+NV+89103" target="_blank" rel="noopener">Get directions</a></p>
+            <p><a class="u-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=4440+Arville+St+%238%2C+Las+Vegas%2C+NV+89103" target="_blank" rel="noopener">Get directions</a></p>
           </div>
         </div>
         <div>
@@ -915,7 +915,7 @@
             <p style="margin-top:12px"><a href="#view-booking">View your booking · Live status</a></p>
             <div class="review-ask">
               <p>Reviews help other drivers find us<span>Once your car is done and you're happy with the work, a Google review means a lot to a small shop like ours.</span></p>
-              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=San+Pedro+Automotive%2C+4440+Arville+St+%238%2C+Las+Vegas%2C+NV+89103" target="_blank" rel="noopener">Leave a Google review</a>
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=4440+Arville+St+%238%2C+Las+Vegas%2C+NV+89103" target="_blank" rel="noopener">Leave a Google review</a>
             </div>
           </div>
         </div>
@@ -1015,7 +1015,7 @@
       <div class="rv">
         <p class="label">05 · About the shop</p>
         <h2>We open it. We find it. We fix it.</h2>
-        <p class="lede">The owner owns 702's Garage and leads the work in the shop himself — an ASE Master Technician on site, not behind a desk. Las Vegas families have kept bringing their cars back to him for 20–30 years, foreign and domestic alike.</p>
+        <p class="lede">702's Garage is an independent auto repair shop at 4440 Arville St #8 in Las Vegas, rated 4.9 stars across 78 reviews. Diagnostics, brakes, oil changes, suspension and general repair for foreign and domestic vehicles.</p>
       </div>
     </div>
   </section>
@@ -1092,7 +1092,7 @@
     <div class="footer-grid">
       <div>
         <p class="f-brand-name">702's Garage</p>
-        <p style="margin-top:12px">Independent auto repair in Las Vegas, California. Owner-run by ASE Master Technician The owner.</p>
+        <p style="margin-top:12px">Independent auto repair in Las Vegas, Nevada. Rated 4.9 stars across 78 reviews.</p>
       </div>
       <div>
         <h4>Quick links</h4>
@@ -2098,7 +2098,7 @@
      visitor writes is passed to the shop as a message in its own
      store, shown in the dashboard's Assistant Messages box — never
      mixed into the booking jobs list. */
-  var DIR_URL = "https://www.google.com/maps/dir/?api=1&destination=San+Pedro+Automotive%2C+4440+Arville+St+%238%2C+Las+Vegas%2C+NV+89103";
+  var DIR_URL = "https://www.google.com/maps/dir/?api=1&destination=4440+Arville+St+%238%2C+Las+Vegas%2C+NV+89103";
   var ANSWERS = {
     hours: "We're open <strong>Monday to Friday, 7:00 AM – 4:30 PM</strong>. The shop is at 4440 Arville St #8, Las Vegas, NV 89103 — <a href=\"" + DIR_URL + "\" target=\"_blank\" rel=\"noopener\">get directions</a>.",
     location: "You'll find us at <strong>4440 Arville St #8, Las Vegas, NV 89103</strong>. <a href=\"" + DIR_URL + "\" target=\"_blank\" rel=\"noopener\">Get directions</a> — or call <a href=\"tel:+17026121575\">(702) 612-1575</a> and we'll talk you in.",
