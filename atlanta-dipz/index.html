@@ -12,24 +12,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
 <style>
   :root{
-    color-scheme: dark;
-    --paper:#12100B;
-    --paper-2:#181410;
-    --sheet:#1E1A13;
-    --ink:#F1EBDA;
+    color-scheme: light;
+    --paper:#F4F4F6;
+    --paper-2:#EBEBEE;
+    --sheet:#FFFFFF;
+    --ink:#1D1D21;
     --ink-deep:#0B0906;
-    --ink-2:#B8AF97;
-    --ink-3:#968C74;
-    --amber:#E9A13B;
-    --amber-deep:#C9821E;
-    --amber-ink:#E9A13B;
-    --amber-tint:rgba(233,161,59,.14);
-    --line:#2C2719;
-    --line-strong:#4A4230;
-    --on-ink:#E9E2D0;
-    --on-ink-2:#B7AE97;
+    --ink-2:#5D5D64;
+    --ink-3:#8B8B93;
+    --amber:#84CC16;
+    --amber-deep:#65A30D;
+    --amber-ink:#4D7C0F;
+    --amber-tint:rgba(132,204,22,.16);
+    --line:#DDDDDF;
+    --line-strong:#C6C6CC;
+    --on-ink:#EDEDEF;
+    --on-ink-2:#AEAEB6;
     --line-ink:rgba(250,247,240,.14);
-    --field:#161310;
+    --field:#F0F0F2;
     --ok:#57C57B;
     --ok-bg:#15301D;
     --err:#F08A80;
@@ -129,6 +129,8 @@
     color:#171310;display:flex;align-items:center;justify-content:center;
   }
   .brand-mark svg{width:22px;height:22px}
+  .brand-logo{height:52px;width:auto;border-radius:9px;display:block;flex:0 0 auto}
+  .f-logo{height:72px;width:auto;border-radius:10px;display:block;margin-bottom:14px}
   .brand-name{
     font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:20px;line-height:1.05;
     letter-spacing:.015em;text-transform:uppercase;display:block;white-space:nowrap;
@@ -261,7 +263,7 @@
     margin-top:16px;background:var(--amber);border-radius:8px;
     padding:18px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between;
   }
-  .est-bar .lab{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#5C430D}
+  .est-bar .lab{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#243B06}
   .est-bar .total{font-weight:800;font-size:38px;color:#171310;line-height:1;font-variant-numeric:tabular-nums}
   .est-note{color:var(--ink-2);font-size:15px;margin-top:16px;max-width:44em}
   .est-msg{color:var(--amber-ink);font-weight:600;margin-top:12px}
@@ -322,7 +324,7 @@
   .chip .dnum{font-size:17px;font-weight:700;color:var(--ink)}
   .chip.time{flex-direction:row;font-variant-numeric:tabular-nums;font-weight:600}
   .chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber-deep);color:#171310;font-weight:700}
-  .chip[aria-pressed="true"] .dow{color:#5C430D}
+  .chip[aria-pressed="true"] .dow{color:#243B06}
   .chip[aria-pressed="true"] .dnum{color:#171310}
   /* Pick-up & drop toggle */
   .toggle-row{
@@ -661,6 +663,7 @@
     .header-in{gap:6px 10px;padding-top:10px;padding-bottom:8px}
     .brand{gap:9px;flex:1 1 auto;min-width:0;min-height:40px}
     .brand-mark{width:36px;height:36px;flex:0 0 36px}
+    .brand-logo{height:42px}
     .brand-mark svg{width:19px;height:19px}
     .brand-name{font-size:15px}
     .brand-sub{display:none}
@@ -693,10 +696,10 @@
 <header class="site">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="Atlanta Dipz — home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+      <img class="brand-logo" src="logo.webp" alt="Atlanta Dipz logo" width="150" height="150" />
       <span>
         <span class="brand-name">Atlanta Dipz</span>
-        <span class="brand-sub">Auto repair · Atlanta, GA</span>
+        <span class="brand-sub">Mobile mechanic &amp; detailer · Lithonia, GA</span>
       </span>
     </a>
     <a class="btn header-call" href="#book">Book service</a>
@@ -732,7 +735,7 @@
     <div class="hero-scrim" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero-inner">
-        <p class="label">Auto repair · Atlanta, GA</p>
+        <p class="label">Mobile mechanic · Lithonia, GA</p>
         <h1>Atlanta Dipz</h1>
         <p class="lede">Maintenance, service, repairs and diagnostics for foreign and domestic vehicles — owner-run in Atlanta, with the price agreed before any work begins.</p>
         <div class="hero-ctas">
@@ -1015,7 +1018,7 @@
       <div class="rv">
         <p class="label">05 · About the shop</p>
         <h2>We open it. We find it. We fix it.</h2>
-        <p class="lede">The owner owns Atlanta Dipz and leads the work in the shop himself — an ASE Master Technician on site, not behind a desk. Atlanta families have kept bringing their cars back to him for 20–30 years, foreign and domestic alike.</p>
+        <p class="lede">Atlanta Dipz is a mobile mechanic and detailer serving Lithonia and the Atlanta area — we come to you. Diagnostics, oil changes, brakes, batteries and general repairs, plus detailing and vinyl wrap.</p>
       </div>
     </div>
   </section>
@@ -1091,8 +1094,9 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
+        <img class="f-logo" src="logo.webp" alt="Atlanta Dipz logo" width="150" height="150" loading="lazy" />
         <p class="f-brand-name">Atlanta Dipz</p>
-        <p style="margin-top:12px">Independent auto repair in Atlanta, California. Owner-run by ASE Master Technician The owner.</p>
+        <p style="margin-top:12px">Mobile mechanic and detailer in Lithonia, GA — we come to you.</p>
       </div>
       <div>
         <h4>Quick links</h4>
