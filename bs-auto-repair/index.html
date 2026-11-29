@@ -20,10 +20,10 @@
     --ink-deep:#0B0906;
     --ink-2:#B8AF97;
     --ink-3:#968C74;
-    --amber:#E9A13B;
-    --amber-deep:#C9821E;
-    --amber-ink:#E9A13B;
-    --amber-tint:rgba(233,161,59,.14);
+    --amber:#0FB5AE;
+    --amber-deep:#0A8A84;
+    --amber-ink:#2DD4BF;
+    --amber-tint:rgba(15,181,174,.14);
     --line:#2C2719;
     --line-strong:#4A4230;
     --on-ink:#E9E2D0;
@@ -34,7 +34,7 @@
     --ok-bg:#15301D;
     --err:#F08A80;
     --err-bg:#3B1D19;
-    --focus:#E9A13B;
+    --focus:#0FB5AE;
     --ease:cubic-bezier(0.22,1,0.36,1);
   }
   html{scroll-behavior:smooth}
@@ -261,7 +261,7 @@
     margin-top:16px;background:var(--amber);border-radius:8px;
     padding:18px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between;
   }
-  .est-bar .lab{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#5C430D}
+  .est-bar .lab{font-size:13px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#063F3C}
   .est-bar .total{font-weight:800;font-size:38px;color:#171310;line-height:1;font-variant-numeric:tabular-nums}
   .est-note{color:var(--ink-2);font-size:15px;margin-top:16px;max-width:44em}
   .est-msg{color:var(--amber-ink);font-weight:600;margin-top:12px}
@@ -295,7 +295,7 @@
      obvious the field opens a scrollable list to pick from */
   #f-make,#f-model{
     appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:38px;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23E9A13B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%230FB5AE' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
     background-repeat:no-repeat;background-position:right 13px center;background-size:14px 14px;
   }
   #f-model:disabled{opacity:.6;cursor:not-allowed}
@@ -322,7 +322,7 @@
   .chip .dnum{font-size:17px;font-weight:700;color:var(--ink)}
   .chip.time{flex-direction:row;font-variant-numeric:tabular-nums;font-weight:600}
   .chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber-deep);color:#171310;font-weight:700}
-  .chip[aria-pressed="true"] .dow{color:#5C430D}
+  .chip[aria-pressed="true"] .dow{color:#063F3C}
   .chip[aria-pressed="true"] .dnum{color:#171310}
   /* Pick-up & drop toggle */
   .toggle-row{
@@ -829,7 +829,7 @@
             4306 E Charleston Blvd, Las Vegas, NV 89104</p>
             <p>Mon–Fri · 7:00 AM – 4:30 PM<br />
             Phone: <a href="tel:+17023993822">(702) 399-3822</a></p>
-            <p><a class="u-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=San+Pedro+Automotive%2C+4306+E+Charleston+Blvd%2C+Las+Vegas%2C+NV+89104" target="_blank" rel="noopener">Get directions</a></p>
+            <p><a class="u-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=B&S+Auto+Repair%2C+4306+E+Charleston+Blvd%2C+Las+Vegas%2C+NV+89104" target="_blank" rel="noopener">Get directions</a></p>
           </div>
         </div>
         <div>
@@ -915,7 +915,7 @@
             <p style="margin-top:12px"><a href="#view-booking">View your booking · Live status</a></p>
             <div class="review-ask">
               <p>Reviews help other drivers find us<span>Once your car is done and you're happy with the work, a Google review means a lot to a small shop like ours.</span></p>
-              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=San+Pedro+Automotive%2C+4306+E+Charleston+Blvd%2C+Las+Vegas%2C+NV+89104" target="_blank" rel="noopener">Leave a Google review</a>
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=B&S+Auto+Repair%2C+4306+E+Charleston+Blvd%2C+Las+Vegas%2C+NV+89104" target="_blank" rel="noopener">Leave a Google review</a>
             </div>
           </div>
         </div>
@@ -1015,7 +1015,7 @@
       <div class="rv">
         <p class="label">05 · About the shop</p>
         <h2>We open it. We find it. We fix it.</h2>
-        <p class="lede">The owner owns B&S Auto Repair and leads the work in the shop himself — an ASE Master Technician on site, not behind a desk. Las Vegas families have kept bringing their cars back to him for 20–30 years, foreign and domestic alike.</p>
+        <p class="lede">B&S Auto Repair is an independent auto repair and tire shop on East Charleston Boulevard in Las Vegas — diagnostics, brakes, oil changes, batteries, A/C repair and tires for foreign and domestic vehicles.</p>
       </div>
     </div>
   </section>
@@ -1092,7 +1092,7 @@
     <div class="footer-grid">
       <div>
         <p class="f-brand-name">B&S Auto Repair</p>
-        <p style="margin-top:12px">Independent auto repair in Las Vegas, California. Owner-run by ASE Master Technician The owner.</p>
+        <p style="margin-top:12px">Independent auto repair and tire shop in Las Vegas, NV.</p>
       </div>
       <div>
         <h4>Quick links</h4>
@@ -2098,7 +2098,7 @@
      visitor writes is passed to the shop as a message in its own
      store, shown in the dashboard's Assistant Messages box — never
      mixed into the booking jobs list. */
-  var DIR_URL = "https://www.google.com/maps/dir/?api=1&destination=San+Pedro+Automotive%2C+4306+E+Charleston+Blvd%2C+Las+Vegas%2C+NV+89104";
+  var DIR_URL = "https://www.google.com/maps/dir/?api=1&destination=B&S+Auto+Repair%2C+4306+E+Charleston+Blvd%2C+Las+Vegas%2C+NV+89104";
   var ANSWERS = {
     hours: "We're open <strong>Monday to Friday, 7:00 AM – 4:30 PM</strong>. The shop is at 4306 E Charleston Blvd, Las Vegas, NV 89104 — <a href=\"" + DIR_URL + "\" target=\"_blank\" rel=\"noopener\">get directions</a>.",
     location: "You'll find us at <strong>4306 E Charleston Blvd, Las Vegas, NV 89104</strong>. <a href=\"" + DIR_URL + "\" target=\"_blank\" rel=\"noopener\">Get directions</a> — or call <a href=\"tel:+17023993822\">(702) 399-3822</a> and we'll talk you in.",
