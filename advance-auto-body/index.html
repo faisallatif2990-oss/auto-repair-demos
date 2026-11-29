@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="Demo website concept for Advance Auto Body — auto repair in Dallas, CA. Diagnostics, brakes, oil changes, suspension and general repair for foreign and domestic vehicles." />
+<meta name="description" content="Demo website concept for Advance Auto Body — auto repair in Dallas, TX. Diagnostics, brakes, oil changes, suspension and general repair for foreign and domestic vehicles." />
 <link rel="icon" href="data:," />
-<title>Advance Auto Body — Auto Repair in Dallas, CA</title>
+<title>Advance Auto Body — Auto Repair in Dallas, TX</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
@@ -20,10 +20,10 @@
     --ink-deep:#0B0906;
     --ink-2:#B8AF97;
     --ink-3:#968C74;
-    --amber:#E9A13B;
-    --amber-deep:#C9821E;
-    --amber-ink:#E9A13B;
-    --amber-tint:rgba(233,161,59,.14);
+    --amber:#E3B341;
+    --amber-deep:#B9862B;
+    --amber-ink:#E3B341;
+    --amber-tint:rgba(227,179,65,.14);
     --line:#2C2719;
     --line-strong:#4A4230;
     --on-ink:#E9E2D0;
@@ -129,6 +129,8 @@
     color:#171310;display:flex;align-items:center;justify-content:center;
   }
   .brand-mark svg{width:22px;height:22px}
+  .brand-logo{height:52px;width:auto;border-radius:9px;display:block;flex:0 0 auto}
+  .f-logo{height:72px;width:auto;border-radius:10px;display:block;margin-bottom:14px}
   .brand-name{
     font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:20px;line-height:1.05;
     letter-spacing:.015em;text-transform:uppercase;display:block;white-space:nowrap;
@@ -661,6 +663,7 @@
     .header-in{gap:6px 10px;padding-top:10px;padding-bottom:8px}
     .brand{gap:9px;flex:1 1 auto;min-width:0;min-height:40px}
     .brand-mark{width:36px;height:36px;flex:0 0 36px}
+    .brand-logo{height:42px}
     .brand-mark svg{width:19px;height:19px}
     .brand-name{font-size:15px}
     .brand-sub{display:none}
@@ -693,10 +696,10 @@
 <header class="site">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="Advance Auto Body — home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+      <img class="brand-logo" src="logo.webp" alt="Advance Auto Body logo" width="132" height="38" />
       <span>
         <span class="brand-name">Advance Auto Body</span>
-        <span class="brand-sub">Auto repair · Dallas, CA</span>
+        <span class="brand-sub">Auto repair · Dallas, TX</span>
       </span>
     </a>
     <a class="btn header-call" href="#book">Book service</a>
@@ -732,7 +735,7 @@
     <div class="hero-scrim" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero-inner">
-        <p class="label">Auto repair · Dallas, CA</p>
+        <p class="label">Auto repair · Dallas, TX</p>
         <h1>Advance Auto Body</h1>
         <p class="lede">Maintenance, service, repairs and diagnostics for foreign and domestic vehicles — owner-run in Dallas, with the price agreed before any work begins.</p>
         <div class="hero-ctas">
@@ -1015,7 +1018,7 @@
       <div class="rv">
         <p class="label">05 · About the shop</p>
         <h2>We open it. We find it. We fix it.</h2>
-        <p class="lede">The owner owns Advance Auto Body and leads the work in the shop himself — an ASE Master Technician on site, not behind a desk. Dallas families have kept bringing their cars back to him for 20–30 years, foreign and domestic alike.</p>
+        <p class="lede">Advance Auto Body is a body shop on Dennis Road in Dallas — dent repair, bumper repair, paint and custom work, with free estimates, and it works with all insurance companies.</p>
       </div>
     </div>
   </section>
@@ -1091,8 +1094,9 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
+        <img class="f-logo" src="logo.webp" alt="Advance Auto Body logo" width="132" height="38" loading="lazy" />
         <p class="f-brand-name">Advance Auto Body</p>
-        <p style="margin-top:12px">Independent auto repair in Dallas, California. Owner-run by ASE Master Technician The owner.</p>
+        <p style="margin-top:12px">Auto body repair in Dallas, Texas.</p>
       </div>
       <div>
         <h4>Quick links</h4>
