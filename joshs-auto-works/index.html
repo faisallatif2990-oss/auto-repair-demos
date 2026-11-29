@@ -20,10 +20,10 @@
     --ink-deep:#0B0906;
     --ink-2:#B8AF97;
     --ink-3:#968C74;
-    --amber:#E9A13B;
-    --amber-deep:#C9821E;
-    --amber-ink:#E9A13B;
-    --amber-tint:rgba(233,161,59,.14);
+    --amber:#9A9A9A;
+    --amber-deep:#767676;
+    --amber-ink:#C9C9C9;
+    --amber-tint:rgba(154,154,154,.16);
     --line:#2C2719;
     --line-strong:#4A4230;
     --on-ink:#E9E2D0;
@@ -129,6 +129,8 @@
     color:#171310;display:flex;align-items:center;justify-content:center;
   }
   .brand-mark svg{width:22px;height:22px}
+  .brand-logo{height:52px;width:auto;border-radius:9px;display:block;flex:0 0 auto}
+  .f-logo{height:72px;width:auto;border-radius:10px;display:block;margin-bottom:14px}
   .brand-name{
     font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:20px;line-height:1.05;
     letter-spacing:.015em;text-transform:uppercase;display:block;white-space:nowrap;
@@ -661,6 +663,7 @@
     .header-in{gap:6px 10px;padding-top:10px;padding-bottom:8px}
     .brand{gap:9px;flex:1 1 auto;min-width:0;min-height:40px}
     .brand-mark{width:36px;height:36px;flex:0 0 36px}
+    .brand-logo{height:42px}
     .brand-mark svg{width:19px;height:19px}
     .brand-name{font-size:15px}
     .brand-sub{display:none}
@@ -693,7 +696,7 @@
 <header class="site">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="Josh's Auto Works — home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+      <img class="brand-logo" src="logo.webp" alt="Josh's Auto Works logo" width="200" height="200" />
       <span>
         <span class="brand-name">Josh's Auto Works</span>
         <span class="brand-sub">Auto repair · Austin, TX</span>
@@ -829,7 +832,7 @@
             Mobile service — Austin, TX</p>
             <p>Mon–Fri · 7:00 AM – 4:30 PM<br />
             Phone: <a href="tel:+15129873644">(512) 987-3644</a></p>
-            <p><a class="u-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=San+Pedro+Automotive%2C+Mobile+service+%E2%80%94+Austin%2C+TX" target="_blank" rel="noopener">Get directions</a></p>
+            <p><a class="u-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Josh%27s+Auto+Works%2C+Mobile+service+%E2%80%94+Austin%2C+TX" target="_blank" rel="noopener">Get directions</a></p>
           </div>
         </div>
         <div>
@@ -915,7 +918,7 @@
             <p style="margin-top:12px"><a href="#view-booking">View your booking · Live status</a></p>
             <div class="review-ask">
               <p>Reviews help other drivers find us<span>Once your car is done and you're happy with the work, a Google review means a lot to a small shop like ours.</span></p>
-              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=San+Pedro+Automotive%2C+Mobile+service+%E2%80%94+Austin%2C+TX" target="_blank" rel="noopener">Leave a Google review</a>
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Josh%27s+Auto+Works%2C+Mobile+service+%E2%80%94+Austin%2C+TX" target="_blank" rel="noopener">Leave a Google review</a>
             </div>
           </div>
         </div>
@@ -1015,7 +1018,7 @@
       <div class="rv">
         <p class="label">05 · About the shop</p>
         <h2>We open it. We find it. We fix it.</h2>
-        <p class="lede">The owner owns Josh's Auto Works and leads the work in the shop himself — an ASE Master Technician on site, not behind a desk. Austin families have kept bringing their cars back to him for 20–30 years, foreign and domestic alike.</p>
+        <p class="lede">Josh's Auto Works is an Austin-area mechanic offering mobile and in-shop service — repairs done where the car sits or in the shop, and described in its own ads as five-star reviewed.</p>
       </div>
     </div>
   </section>
@@ -1091,8 +1094,9 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
+        <img class="f-logo" src="logo.webp" alt="Josh's Auto Works logo" width="200" height="200" loading="lazy" />
         <p class="f-brand-name">Josh's Auto Works</p>
-        <p style="margin-top:12px">Independent auto repair in Austin, California. Owner-run by ASE Master Technician The owner.</p>
+        <p style="margin-top:12px">Mobile &amp; in-shop auto repair in Austin, Texas — five-star reviewed in its own ads.</p>
       </div>
       <div>
         <h4>Quick links</h4>
@@ -2098,7 +2102,7 @@
      visitor writes is passed to the shop as a message in its own
      store, shown in the dashboard's Assistant Messages box — never
      mixed into the booking jobs list. */
-  var DIR_URL = "https://www.google.com/maps/dir/?api=1&destination=San+Pedro+Automotive%2C+Mobile+service+%E2%80%94+Austin%2C+TX";
+  var DIR_URL = "https://www.google.com/maps/dir/?api=1&destination=Josh%27s+Auto+Works%2C+Mobile+service+%E2%80%94+Austin%2C+TX";
   var ANSWERS = {
     hours: "We're open <strong>Monday to Friday, 7:00 AM – 4:30 PM</strong>. The shop is at Mobile service — Austin, TX — <a href=\"" + DIR_URL + "\" target=\"_blank\" rel=\"noopener\">get directions</a>.",
     location: "You'll find us at <strong>Mobile service — Austin, TX</strong>. <a href=\"" + DIR_URL + "\" target=\"_blank\" rel=\"noopener\">Get directions</a> — or call <a href=\"tel:+15129873644\">(512) 987-3644</a> and we'll talk you in.",
